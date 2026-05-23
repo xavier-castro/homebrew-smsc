@@ -5,21 +5,21 @@
 class Smsc < Formula
   desc "TUI for applying package-manager release-age gates"
   homepage "https://github.com/xavier-castro/smsc"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.0/smsc_Darwin_x86_64.tar.gz"
-      sha256 "4d1b43449f770ff522428cce7db3b2c8d279bab3dccdff03dcea4d9268d9ef2c"
+      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.1/smsc_Darwin_x86_64.tar.gz"
+      sha256 "87a80a0f86230a127de8742eb440d1f7660249e8f9812489bb723f2735ffdcad"
 
       define_method(:install) do
         bin.install "smsc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.0/smsc_Darwin_arm64.tar.gz"
-      sha256 "4a5b62db501a7509fd651bb5845ea10297091442b43719bed7df9c7236c9a5d9"
+      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.1/smsc_Darwin_arm64.tar.gz"
+      sha256 "a7499f1bf48d9387b3581880b9ebc49264a2a6260a6bdf72cca4035f37bf1619"
 
       define_method(:install) do
         bin.install "smsc"
@@ -29,15 +29,15 @@ class Smsc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.0/smsc_Linux_x86_64.tar.gz"
-      sha256 "b47032b7223bc881d0cd7482fe29a1e54db2eb7b4f61cb18c03d070781ec6b07"
+      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.1/smsc_Linux_x86_64.tar.gz"
+      sha256 "f7b919a778e638f9f8bf8a3f2e1e385c89585f11bb9d9588ce6adcfa77b00a0f"
       define_method(:install) do
         bin.install "smsc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.0/smsc_Linux_arm64.tar.gz"
-      sha256 "3e834be7a0c4077cf14b3f8252e626bac46e4a165868db3d4aa7ae05a9486f8f"
+      url "https://github.com/xavier-castro/smsc/releases/download/v0.1.1/smsc_Linux_arm64.tar.gz"
+      sha256 "24683a90544deaaaaa723ad078004fbcaa9be75f5cc94ab7b7fcceb5c8160a4b"
       define_method(:install) do
         bin.install "smsc"
       end
